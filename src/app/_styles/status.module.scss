@@ -1,0 +1,82 @@
+.status {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+  max-width: 36rem;
+  padding-block: var(--space-9);
+
+  p {
+    color: var(--color-text-muted);
+  }
+}
+
+.centered {
+  justify-items: center;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.icon {
+  display: grid;
+  width: 5rem;
+  height: 5rem;
+  color: var(--color-accent-ink);
+  place-items: center;
+  background: var(--color-accent);
+  border-radius: var(--radius-pill);
+  animation: bounce var(--dur-slow) var(--ease-out);
+}
+
+.warn {
+  color: var(--color-on-brand);
+  background: var(--color-hot);
+}
+
+@keyframes bounce {
+  from {
+    transform: scale(0.3) rotate(-20deg);
+  }
+}
+
+.code {
+  font-family: var(--font-display);
+  font-size: var(--fs-hero);
+  font-weight: 700;
+  color: var(--color-brand);
+}
+
+.skeleton {
+  display: grid;
+  gap: var(--space-4);
+  padding-block: var(--space-7);
+}
+
+.bar {
+  height: 1.25rem;
+  background: var(--color-surface-2);
+  border-radius: var(--radius-sm);
+  animation: pulse 1.2s ease-in-out infinite alternate;
+
+  &:first-child {
+    width: 60%;
+    height: 2.5rem;
+  }
+
+  &:nth-child(2) {
+    width: 80%;
+  }
+
+  &:nth-child(3) {
+    width: 45%;
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.5;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
